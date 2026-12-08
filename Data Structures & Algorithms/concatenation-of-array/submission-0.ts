@@ -1,0 +1,16 @@
+class Solution {
+    /**
+     * @param {number[]} nums
+     * @return {number[]}
+     */
+    getConcatenation(nums: number[]): number[] {
+        let ans: number[] = []
+        for (let i: number = 0;i<nums.length;i++){
+            ans.push(nums[i]);
+        }
+        for (let i: number = 0;i<nums.length;i++){
+            ans.push(nums[i]);
+        }
+        return ans
+    }
+}
